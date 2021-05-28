@@ -3,6 +3,6 @@
 - Beginners Guide
 - [Install instructions](https://github.com/ORingnet/IoT-Terminal-Block-App/wiki/Install-instructions)
 - Quick Start Guide
-- [Release Notes](https://github.com/ORingnet/IoT-Terminal-Block-App/blob/main/ReleaseNote.md)
+- [Release Notes](https://github.com/ORingnet/IoT-Terminal-Block-App/wiki/Release-Notes)
 - [Appium EVT Report](https://kuanchunchen.github.io)
 
