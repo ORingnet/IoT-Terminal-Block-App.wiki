@@ -9,5 +9,11 @@ follow the remaining instructions in the Quick Start Guide to run the software. 
 ### App Install
 - [App Link](https://play.google.com/apps/internaltest/4699210505717851596)
 
+### App Uses Permission
+- BLUETOOTH
+- INTERNET
+- READ_EXTERNAL_STORAGE
+- WRITE_EXTERNAL_STORAGE
+
 
 
