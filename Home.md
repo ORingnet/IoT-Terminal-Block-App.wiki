@@ -1,4 +1,4 @@
-## Welcome to the IoT-Terminal-Block-App wiki!
+## IoT-Terminal-Block-App wiki
 - [Home](https://github.com/ORingnet/IoT-Terminal-Block-App/wiki)
 - Beginners Guide
 - [Install instructions](https://github.com/ORingnet/IoT-Terminal-Block-App/wiki/Install-instructions)
