@@ -1,13 +1,8 @@
 ## Welcome to the IoT-Terminal-Block-App wiki!
 - [Home](https://github.com/ORingnet/IoT-Terminal-Block-App/wiki)
-### Android
 - Beginners Guide
 - Install instructions
 - Quick Start Guide
 - [Release Notes](https://github.com/ORingnet/IoT-Terminal-Block-App/blob/main/ReleaseNote.md)
 - [Appium EVT Report](https://kuanchunchen.github.io)
 
-### IOS
-- Beginners Guide
-- Install instructions
-- Quick Start Guide
