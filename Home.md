@@ -5,3 +5,5 @@
 - [Release Notes](https://github.com/ORingnet/IoT-Terminal-Block-App/wiki/Release-Notes)
 - [Appium EVT Report](https://kuanchunchen.github.io)
 
+These documents describe the original IoT-Terminal-Block app and guide for device.
+
