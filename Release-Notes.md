@@ -1,4 +1,4 @@
 ## Release Note
 
-- Android Release Notes 
+- [Android Release Notes](https://github.com/ORingnet/IoT-Terminal-Block-App/blob/main/ReleaseNote.md)
 - IOS Release Notes
