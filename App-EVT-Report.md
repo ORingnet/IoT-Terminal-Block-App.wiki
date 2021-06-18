@@ -1,3 +1,3 @@
 ### Appium EVT
 
-[Link](https://kuanchunchen.github.io/WM_Evt_Site/)
+- [Click to check](https://kuanchunchen.github.io/WM_Evt_Site/)
