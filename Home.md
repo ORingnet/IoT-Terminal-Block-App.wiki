@@ -4,7 +4,7 @@
 - [Quick Start Guide](https://github.com/ORingnet/IoT-Terminal-Block-App/wiki/Quick-Start-Guide)
 - [Release Notes](https://github.com/ORingnet/IoT-Terminal-Block-App/wiki/Release-Notes)
 - [ISSUE](https://github.com/ORingnet/IoT-Terminal-Block-App/wiki/ISSUE)
-- [Appium EVT Report](https://github.com/ORingnet/IoT-Terminal-Block-App/wiki/App-EVT-Report)
+- [Appium EVT Report](https://kuanchunchen.github.io/WM_Evt_Site/)
 
 These documents describe the original IoT-Terminal-Block app and guide for WM device.
 
