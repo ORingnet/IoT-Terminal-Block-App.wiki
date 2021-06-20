@@ -7,6 +7,7 @@
 - [#28827](http://192.168.2.30/redmine/issues/28827) -> Device Name 字節限制4 -12 , 並加上常規 ascii 可轉換自保護
 - [#28843](http://192.168.2.30/redmine/issues/28843) -> Slave ID 已加入安全值保護
 - [#28874](http://192.168.2.30/redmine/issues/28874) -> 已解決選擇項目對應單位變換問題
+- [#28805](http://192.168.2.30/redmine/issues/28805)
 
 
 ### 處理中
