@@ -4,6 +4,7 @@
 - (UI Design) : 表示目前App UI尚未完整
 
 ### FW v4
+- I/O Page -> DI Config -> Trigger Enable button -> (Not Change)
 - Gateway Page ->  BaudRate -> (Not Change)
 - RTD Config page -> High/Low Enable Button -> (Not Change)
 - RTD Config page -> XY%threshold -> (Not Support)
