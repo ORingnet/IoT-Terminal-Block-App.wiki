@@ -1,6 +1,5 @@
 ## App v2.6.0 處理議題
 ### 已處理項
-- [#28852](http://192.168.2.30/redmine/issues/28852) -> 已加上定時自動刷新功能
 - [#28855](http://192.168.2.30/redmine/issues/28855) -> 新增了上下限安全值
 - [#28827](http://192.168.2.30/redmine/issues/28827) -> Device Name 字節限制4 -12 , 並加上常規 ascii 可轉換自保護
 - [#28843](http://192.168.2.30/redmine/issues/28843) -> Slave ID 已加入安全值保護
@@ -14,6 +13,7 @@
 - [#28874 RTD/TC/CJC 讀值的顯示問題](http://192.168.2.30/redmine/issues/28874)
 - [#28871 RTD/TC switch 選單問題](http://192.168.2.30/redmine/issues/28871)
 - [#28868 AI configure - Alarm設定失效](http://192.168.2.30/redmine/issues/28868)
+- [#28852 Dashboard,IO 顯示值不會自動更新](http://192.168.2.30/redmine/issues/28852)
 - [#28844](http://192.168.2.30/redmine/issues/28844)
 - [#28845](http://192.168.2.30/redmine/issues/28845)
 - [#28858](http://192.168.2.30/redmine/issues/28858)
