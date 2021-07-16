@@ -1,6 +1,5 @@
 ## App v2.6.0 處理議題
 ### 已處理項
-- [#28855](http://192.168.2.30/redmine/issues/28855) -> 新增了上下限安全值
 - [#28827](http://192.168.2.30/redmine/issues/28827) -> Device Name 字節限制4 -12 , 並加上常規 ascii 可轉換自保護
 - [#28843](http://192.168.2.30/redmine/issues/28843) -> Slave ID 已加入安全值保護
 - [#28805](http://192.168.2.30/redmine/issues/28805) -> 設定完成後再次點擊CONFIGURE查看時會主動再撈一次最新的資料
